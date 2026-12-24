@@ -59,7 +59,7 @@ if (form) {
 
         e.preventDefault();
 
-        alert("✅ Thank you! Your message has been sent to Codeqor.");
+        alert("Thank you! Your message has been sent to Codeqor.");
 
         form.reset();
 
@@ -82,8 +82,8 @@ topBtn.style.right = "20px";
 topBtn.style.width = "50px";
 topBtn.style.height = "50px";
 topBtn.style.border = "none";
-topBtn.style.borderRadius = "50%";
-topBtn.style.background = "#4f46e5";
+topBtn.style.borderRadius = "10px";
+topBtn.style.background = "#0f766e";
 topBtn.style.color = "#fff";
 topBtn.style.fontSize = "22px";
 topBtn.style.cursor = "pointer";
@@ -177,7 +177,7 @@ window.addEventListener("scroll", () => {
 
         if (window.scrollY > 50) {
 
-            navbar.style.boxShadow = "0 8px 25px rgba(0,0,0,0.25)";
+            navbar.style.boxShadow = "none";
 
         } else {
 
@@ -189,4 +189,4 @@ window.addEventListener("scroll", () => {
 
 });
 
-console.log("🚀 CODEQOR Website Loaded Successfully");
+console.log("CODEQOR Website Loaded Successfully");
