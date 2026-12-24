@@ -757,3 +757,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
     .nav-links.active{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;width:100%;background:#141619;border-bottom:1px solid var(--border);padding:8px 30px 16px;}
     .nav-links.active a{padding:10px 0;border-top:1px solid var(--border);}
 }
+
+html,body{overflow-x:clip;max-width:100%}img,table,pre{max-width:100%}
