@@ -676,7 +676,8 @@ footer{
 }
 
 .footer-links a,
-.footer-social a{
+.footer-social a,
+.footer-social span{
     color:var(--muted);
     transition:.3s;
 }
