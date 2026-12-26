@@ -759,3 +759,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 }
 
 html,body{overflow-x:clip;max-width:100%}img,table,pre{max-width:100%}
+
+/* CodeQor final logo */
+.logo-mark{height:46px;width:auto;display:block;flex:none;}
+.footer-logo .logo-mark{height:54px;margin-bottom:12px;}
+.footer-logo .logo .logo-mark{margin-bottom:0;}
+@media(max-width:900px){.footer-logo .logo-mark{margin-left:auto;margin-right:auto;}.footer-logo .logo{justify-content:center;}}
